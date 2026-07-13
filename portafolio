@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOCREATIVOGT | Diseño para Restaurantes y Marcas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+        }
+
+        :root {
+            --color-primario: #2c3e50;
+            --color-secundario: #e74c3c;
+            --color-claro: #f8f9fa;
+            --color-texto: #34495e;
+            --sombra: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        body {
+            color: var(--color-texto);
+            line-height: 1.6;
+            background: white;
+        }
+
+        /* Barra superior */
+        .navegacion {
+            background: white;
+            box-shadow: var(--sombra);
+            padding: 1.2rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .navegacion h2 {
+            color: var(--color-primario);
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        /* Sección principal */
+        .inicio {
+            background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.9)), url('');
+            color: white;
+            text-align: center;
+            padding: 5rem 5%;
+        }
+        .inicio h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+        .inicio p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            opacity: 0.95;
+        }
+        .boton {
+            display: inline-block;
+            background: var(--color-secundario);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease;
+        }
+        .boton:hover {
+            transform: translateY(-3px);
+            background: #c0392b;
+        }
+
+        /* Sección de servicios */
+        .servicios {
+            padding: 4rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .titulo-seccion {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .titulo-seccion h2 {
+            font-size: 2.2rem;
+            color: var(--color-primario);
+            margin-bottom: 0.8rem;
+        }
+        .titulo-seccion p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .contenedor-servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        .tarjeta-servicio {
+            background: var(--color-claro);
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: var(--sombra);
+            transition: all 0.3s ease;
+            border-left: 5px solid var(--color-secundario);
+        }
+        .tarjeta-servicio:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .tarjeta-servicio h3 {
+            color: var(--color-primario);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .tarjeta-servicio p {
+            margin-bottom: 1.2rem;
+        }
+        .lista-detalles {
+            list-style: none;
+        }
+        .lista-detalles li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #ddd;
+        }
+        .lista-detalles li:last-child {
+            border: none;
+        }
+        .lista-detalles li::before {
+            content: "✅ ";
+            color: var(--color-secundario);
+            font-weight: bold;
+        }
+
+        /* Por qué elegirme */
+        .porque-elegir {
+            background: var(--color-claro);
+            padding: 4rem 5%;
+            text-align: center;
+        }
+        .contenedor-razones {
+            max-width: 900px;
+            margin: 2rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        .razon {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--sombra);
+        }
+        .razon h4 {
+            color: var(--color-primario);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Contacto */
+        .contacto {
+            padding: 4rem 5%;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .contacto p {
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+
+        /* Pie de página */
+        footer {
+            background: var(--color-primario);
+            color: white;
+            text-align: center;
+            padding: 2rem 5%;
+        }
+
+        /* Adaptable a celulares */
+        @media (max-width: 768px) {
+            .inicio h1 { font-size: 2rem; }
+            .contenedor-servicios { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <nav class="navegacion">
+        <h2>LOCREATIVOGT</h2>
+    </nav>
+
+    <!-- Sección principal -->
+    <section class="inicio">
+        <h1>Diseños que hacen crecer tu negocio gastronómico</h1>
+        <p>Menús para pantallas digitales, menús impresos con estilos únicos y contenido listo para destacar en tus redes sociales. Todo lo que necesitas para atraer más clientes.</p>
+        <a href="#contacto" class="boton">Solicitar mi diseño</a>
+    </section>
+
+    <!-- Servicios -->
+    <section class="servicios">
+        <div class="titulo-seccion">
+            <h2>Mis Servicios</h2>
+            <p>Diseños personalizados para que tu restaurante tenga la imagen profesional que se merece</p>
+        </div>
+
+        <div class="contenedor-servicios">
+            <!-- Servicio 1 -->
+            <div class="tarjeta-servicio">
+                <h3>📺 Menús para Pantallas Digitales</h3>
+                <p>Diseños modernos y dinámicos optimizados para televisores y pantallas LED de tu local. Cambia tus precios y platos en segundos sin gastar en impresiones.</p>
+                <ul class="lista-detalles">
+                    <li>Formato adaptado a pantallas HD y Full HD</li>
+                    <li>Colores y tipografías legibles a distancia</li>
+                    <li>Espacios destacados para platos estrella</li>
+                    <li>Entrega en archivos editables</li>
+                </ul>
+            </div>
+
+            <!-- Servicio 2 -->
+            <div class="tarjeta-servicio">
+                <h3>📋 Menús para Restaurantes</h3>
+                <p>Diseños con la identidad de tu marca, en todos los estilos que imagines: clásico, rústico, moderno, minimalista o temático.</p>
+                <ul class="lista-detalles">
+                    <li>Adaptados a cualquier tipo de cocina</li>
+                    <li>Distribución estratégica para aumentar ventas</li>
+                    <li>Listos para enviar a impresión</li>
+                    <li>Versiones para cartas, cartillas o pizarras</li>
+                </ul>
+            </div>
+
+            <!-- Servicio 3 -->
+            <div class="tarjeta-servicio">
+                <h3>📱 Contenido para Redes Sociales</h3>
+                <p>Diseños que hacen que tus platos luzcan irresistibles, para que consigas más seguidores y reservas.</p>
+                <ul class="lista-detalles">
+                    <li>Publicaciones para Instagram, Facebook y WhatsApp</li>
+                    <li>Promociones, nuevos platos y eventos especiales</li>
+                    <li>Consistencia visual con tu marca</li>
+                    <li>Entrega en formatos listos para subir</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por qué elegirme -->
+    <section class="porque-elegir">
+        <div class="titulo-seccion">
+            <h2>¿Por qué trabajar con LOCREATIVOGT?</h2>
+        </div>
+        <div class="contenedor-razones">
+            <div class="razon">
+                <h4>✅ Enfoque en ventas</h4>
+                <p>Diseño pensado para que tus clientes elijan tus mejores platos</p>
+            </div>
+            <div class="razon">
+                <h4>✅ Personalización total</h4>
+                <p>Nada de plantillas genéricas: todo adaptado a tu estilo</p>
+            </div>
+            <div class="razon">
+                <h4>✅ Entregas rápidas</h4>
+                <p>Recibes tus diseños en los tiempos que necesites</p>
+            </div>
+            <div class="razon">
+                <h4>✅ Soporte incluido</h4>
+                <p>Revisamos hasta que quedes 100% satisfecho</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contacto" id="contacto">
+        <div class="titulo-seccion">
+            <h2>¿Listo para tener diseños profesionales?</h2>
+        </div>
+        <p>Escríbeme y cuéntame sobre tu restaurante o proyecto. Te daré una propuesta personalizada sin compromiso.</p>
+        <a href="wa.link/5ao228" target="_blank" class="boton">Escribir por WhatsApp</a>
+        <p style="margin-top: 1.5rem; font-size: 0.95rem;">También puedes contactarme al correo: locreativogt@gmail.com</p>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2026 LOCREATIVOGT | Diseño Gráfico para Restaurantes y Marcas</p>
+    </footer>
+
+</body>
+</html>
